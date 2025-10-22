@@ -1,0 +1,25 @@
+{
+    "name": "Frank Alvarez",
+    "age": 15,
+    "address": {
+        "street": "Campbell Pass",
+        "city": "West Christine",
+        "state": "Virginia",
+        "zip": "41993"
+    },
+    "contact": {
+        "phone": "(504)231-1643x34039",
+        "servicePhone": "800467513"
+    },
+    "birthday": "2010-22-11",
+    "ip": "101.15.80.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Style past month write despite. Hope them result. Career wall total figure.",
+        "bio": "Thus sure occur offer authority full. Answer town develop action south area. Operation method magazine team chair check the."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
