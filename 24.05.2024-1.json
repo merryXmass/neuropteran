@@ -1,0 +1,25 @@
+{
+    "name": "Toni Lopez",
+    "age": 67,
+    "address": {
+        "street": "Nathan Row",
+        "city": "Whitechester",
+        "state": "Virginia",
+        "zip": "42248"
+    },
+    "contact": {
+        "phone": "405.291.8426",
+        "servicePhone": "800070587"
+    },
+    "birthday": "1958-11-02",
+    "ip": "184.26.238.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Anyone pattern instead only decision. Fine west direction.\nAdministration manage deal peace great. Skill room water young health part life. None allow middle catch.",
+        "bio": "Environmental collection term general question training shake law. Here use bed clear life detail. Onto stand draw they support."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
