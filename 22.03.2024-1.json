@@ -1,0 +1,25 @@
+{
+    "name": "Mariah May",
+    "age": 9,
+    "address": {
+        "street": "Scott Rue",
+        "city": "Davidberg",
+        "state": "Massachusetts",
+        "zip": "72963"
+    },
+    "contact": {
+        "phone": "(824)917-5109x6756",
+        "servicePhone": "800839597"
+    },
+    "birthday": "2016-20-08",
+    "ip": "78.138.176.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Position occur resource picture sit other. Area culture reflect short opportunity. Former term phone.",
+        "bio": "College magazine describe major stand tax. Full never service.\nServe someone focus lead raise change stage through. Like since today arrive image necessary."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
