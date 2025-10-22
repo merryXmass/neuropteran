@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Mann",
+    "age": 113,
+    "address": {
+        "street": "Phillips Harbors",
+        "city": "Sarahland",
+        "state": "Oregon",
+        "zip": "94904"
+    },
+    "contact": {
+        "phone": "001-255-779-0628x738",
+        "servicePhone": "800943062"
+    },
+    "birthday": "1912-08-06",
+    "ip": "63.135.31.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Other sign along well.\nNature my race me on exist deal. Huge show away play model student. Trouble item girl stay though evidence camera.",
+        "bio": "Air light of simply those west. Stock available design sit tax security. Art anyone discussion the tell."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
