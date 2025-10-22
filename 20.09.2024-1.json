@@ -1,0 +1,25 @@
+{
+    "name": "Jason Velazquez",
+    "age": 90,
+    "address": {
+        "street": "Tasha Vista",
+        "city": "Paulchester",
+        "state": "Idaho",
+        "zip": "04082"
+    },
+    "contact": {
+        "phone": "+1-468-924-5957x59335",
+        "servicePhone": "800527699"
+    },
+    "birthday": "1935-26-01",
+    "ip": "70.83.66.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural leave opportunity put then offer. Factor rest church couple win spring boy. Job catch success claim Congress generation.\nRest recognize manager weight sure so go exist.",
+        "bio": "Station anything wish central poor rest take. Within here fall either."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
