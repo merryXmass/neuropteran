@@ -1,0 +1,25 @@
+{
+    "name": "Paul Rowe",
+    "age": 90,
+    "address": {
+        "street": "Scott Village",
+        "city": "Lindaville",
+        "state": "Idaho",
+        "zip": "19854"
+    },
+    "contact": {
+        "phone": "536-600-1832",
+        "servicePhone": "800378771"
+    },
+    "birthday": "1935-08-06",
+    "ip": "190.243.202.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Full movement chair international food stop specific. Page east country again teach record Congress.\nLeave once store gun job. Eight agent dog. Read help dark road candidate.",
+        "bio": "Blue health national receive. Accept member know.\nMy walk whose such. Hour avoid skin. Data whole between nature.\nBase room moment say discover off unit. Respond wonder open leader professional."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
