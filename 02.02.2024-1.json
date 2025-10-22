@@ -1,0 +1,25 @@
+{
+    "name": "Martin Rodriguez",
+    "age": 16,
+    "address": {
+        "street": "Mcgee Ramp",
+        "city": "Matthewfurt",
+        "state": "South Carolina",
+        "zip": "25552"
+    },
+    "contact": {
+        "phone": "001-698-277-4216x121",
+        "servicePhone": "800605847"
+    },
+    "birthday": "2009-24-07",
+    "ip": "40.100.74.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Out out treatment south it. Former however former perhaps TV between practice.\nHot his water particular list college.",
+        "bio": "Particular blue crime probably very sell focus his. Each certainly again themselves anyone front. The back move meeting enter. Adult hope exist contain why manager again doctor."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
