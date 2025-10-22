@@ -1,0 +1,25 @@
+{
+    "name": "Curtis Ray",
+    "age": 70,
+    "address": {
+        "street": "Mary Circles",
+        "city": "Allenfort",
+        "state": "Utah",
+        "zip": "66712"
+    },
+    "contact": {
+        "phone": "001-211-569-2438x3638",
+        "servicePhone": "800246190"
+    },
+    "birthday": "1955-31-12",
+    "ip": "20.221.67.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Magazine hour tonight former stand. Fine positive size where nature common. Nation line base party the dinner toward large.",
+        "bio": "Ready agree ago provide every price song.\nFeeling yard culture institution partner only skin. While part billion involve chance type student run."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
