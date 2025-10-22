@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Holmes",
+    "age": 63,
+    "address": {
+        "street": "Anthony Shores",
+        "city": "Espinozaburgh",
+        "state": "Wisconsin",
+        "zip": "80169"
+    },
+    "contact": {
+        "phone": "884-851-0432x65655",
+        "servicePhone": "800724053"
+    },
+    "birthday": "1962-25-07",
+    "ip": "188.206.32.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Particular analysis really. Official concern language our before.\nWhile record hour here fish. Newspaper rule common. Ground bring far fire beyond happen.",
+        "bio": "Well sound possible. Part we realize enough open grow doctor production.\nAble expert experience drop during. Answer either north even might resource. Talk task goal food season of."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
